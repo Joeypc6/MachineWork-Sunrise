@@ -1,0 +1,13 @@
+[package]
+name = "mod-machine-work"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+# The pinned SDK's API crate (`cargo sunrise-mod` fetches it into .sunrise/sdk/). Until Sunrise
+# publishes one, .sunrise/sdk/api is a copy of the pinned build's SDK.
+sunrise-mod-api = { path = ".sunrise/sdk/api/crates/sunrise-mod-api" }
+
+[dev-dependencies]
+sunrise-mod-api = { path = ".sunrise/sdk/api/crates/sunrise-mod-api", features = ["testing"] }

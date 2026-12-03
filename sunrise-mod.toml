@@ -1,0 +1,14 @@
+id = "machine_work"
+name = "Machine Work"
+version = "0.1.0"
+description = "A shared capability through which a machine says how far its current operation is and how long one takes, answered for vanilla furnaces, blast furnaces, smokers and brewing stands. For AE2's crafting ETA, Jade's progress lines and recipe viewers."
+authors = ["Joeypc6"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[native]
+game = "26.3"
+# Pinned to Sunrise Nightly 2026-11-17 (2d81263) until the first release publishes an SDK.
+sunrise = "7b1d7c102f8ecec4e9a0a6cb4ab2a68913907cf8"
+mixins = "5a64af938ec86b00d53d16a408aabc0038fb3e57"
